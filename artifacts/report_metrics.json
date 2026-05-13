@@ -1,0 +1,28 @@
+{
+  "dataset_url": "https://archive.ics.uci.edu/ml/machine-learning-databases/wine-quality/winequality-red.csv",
+  "rows": 1599,
+  "feature_count": 11,
+  "benchmarks": [
+    {
+      "matrix_size": 3,
+      "elapsed_ms": 0.0613,
+      "max_identity_error": "1.33e-15"
+    },
+    {
+      "matrix_size": 5,
+      "elapsed_ms": 0.0578,
+      "max_identity_error": "7.36e-16"
+    },
+    {
+      "matrix_size": 8,
+      "elapsed_ms": 0.0859,
+      "max_identity_error": "3.41e-13"
+    },
+    {
+      "matrix_size": 11,
+      "elapsed_ms": 0.1466,
+      "max_identity_error": "8.38e-13"
+    }
+  ],
+  "cuda_status": "CPU report generated; CUDA benchmarking requires a CUDA-capable host."
+}

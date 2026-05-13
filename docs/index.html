@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CUDA Linear Algebra Lab</title>
+  <style>
+    body { font-family: Inter, system-ui, sans-serif; margin: 0; background: #f7f9fc; color: #172033; }
+    main { max-width: 960px; margin: 0 auto; padding: 48px 20px; }
+    h1 { font-size: 42px; margin-bottom: 8px; }
+    .lede { color: #405066; font-size: 18px; line-height: 1.55; }
+    table { width: 100%; border-collapse: collapse; background: white; margin-top: 22px; }
+    th, td { padding: 10px 12px; border-bottom: 1px solid #e6ebf2; text-align: left; }
+    th { background: #ecfeff; }
+    .note { background: white; border: 1px solid #dfe6ef; border-radius: 8px; padding: 18px; margin-top: 24px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>CUDA Linear Algebra Lab</h1>
+  <p class="lede">A numerical-methods benchmark on UCI Wine Quality feature matrices. The CPU path is intentionally dependency-free so the math can be verified on any machine before moving to CUDA.</p>
+  <h2>Gauss-Jordan Inversion Benchmarks</h2>
+  <table><thead><tr><th>matrix_size</th><th>elapsed_ms</th><th>max_identity_error</th></tr></thead><tbody><tr><td>3</td><td>0.0613</td><td>1.33e-15</td></tr><tr><td>5</td><td>0.0578</td><td>7.36e-16</td></tr><tr><td>8</td><td>0.0859</td><td>3.41e-13</td></tr><tr><td>11</td><td>0.1466</td><td>8.38e-13</td></tr></tbody></table>
+  <div class="note"><strong>CUDA extension path:</strong> port the pivoting and row-elimination loops in <code>kernels/gauss_jordan_notes.cu</code>, then compare GPU speedups against these CPU baselines.</div>
+</main>
+</body>
+</html>
